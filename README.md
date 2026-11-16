@@ -14,7 +14,7 @@ Windows PC before it goes out.
 
 ## 🕷️ Ibis Spider: a free AI that reads your own books and answers with the page number
 
-[![Watch the Ibis Spider video](https://img.youtube.com/vi/qY6gdlnmcp0/hqdefault.jpg)](https://youtu.be/qY6gdlnmcp0)
+[![Watch the Ibis Spider 1.0.9 tour](https://img.youtube.com/vi/BmxEAwKA2js/maxresdefault.jpg)](https://youtu.be/BmxEAwKA2js)
 
 - **Answers from YOUR library**, naming the book and the page so you can check it. If the answer isn't in your books, it
   says so instead of making something up.
