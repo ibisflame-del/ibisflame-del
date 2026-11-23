@@ -31,20 +31,26 @@ Windows PC before it goes out.
 
 ---
 
-## 📦 Ibis Quantized Containers (IQC): run AI models and apps in locked boxes on Windows
+## 📦 Ibis Quantized Containers (IQC): your programs and AI models in locked boxes on Windows
 
-[![Watch the IQC tour](https://img.youtube.com/vi/9bVoh04s-f4/maxresdefault.jpg)](https://youtu.be/9bVoh04s-f4)
+[![Watch the IQC 0.5 tour](https://img.youtube.com/vi/wnGFLGvQWZA/maxresdefault.jpg)](https://youtu.be/wnGFLGvQWZA)
 
-- **Locked boxes:** apps run with hard limits on memory, CPU and processes, and can't write outside their box. One
-  button (🔬 PROVE) shows it live on your PC. No Docker, no Linux, no Python to install.
+- **New in 0.5, your programs:** 💽 MY PC sorts every program you have (read-only), measures the space they could give
+  back, and 🗜 shrinks one at a time with Windows' own lossless compression. Every file reads back the same, and UNDO puts
+  it back. 📦 A copy of a program can run in a box, even a desktop program with its window.
+- **Locked boxes:** apps run with hard limits on memory, CPU and processes, and can't write outside their box. The strong
+  wall can't read your files or use the network unless you allow it. One button (🔬 PROVE) shows it live on your PC. No
+  Docker, no Linux, no Python to install.
+- **💬 Ibis and her 💻 coder:** she answers from her own memory and says when she doesn't know; her coder's work counts as
+  PROVEN only when a run after her last change passed.
 - **Shrinks AI models** to fit your graphics card. It turns Hugging Face models (Llama, Qwen, Granite, Gemma and more)
   into GGUF files for Ollama, LM Studio and llama.cpp, checked byte for byte against llama.cpp's own converter.
 - **🏁 Speed test:** runs the same model through every engine on your PC and shows which one is really fastest.
   Measured, not claimed.
 - **🔐 Keys stay safe:** every build is scanned for passwords and keys before it can ship in a box. Keys you pass in are
   sealed with Windows' own encryption.
-- **Honest about limits:** without admin rights, Windows can't stop a boxed program from *reading* your files or using
-  the network. IQC tells you so in the app.
+- **Honest about limits:** in the default box, Windows can't stop a boxed program from *reading* your files or using the
+  network. Use the strong wall for that. IQC tells you which wall each box has.
 
 **→ [Try IQC free on itch.io](https://ibisflame.itch.io/ibis-quantized-containers)**
 
