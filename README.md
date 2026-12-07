@@ -20,6 +20,8 @@ Windows PC before it goes out.
   says so instead of making something up.
 - **Reads what you give it:** PDF, EPUB, Word, Excel, PowerPoint, web pages, even scanned pages. It sorts everything onto
   shelves for you.
+- **Remembers (new in 1.0.11):** tell it something today, ask next week in a new chat, and it knows. Correct it and it
+  keeps the correction. 👍 and 👎 feed its memory, and under every answer it shows what it knew and what it didn't.
 - **Writes with you:** stories, books, scripts, comics, ads, songs, cards, how-to guides and contracts, with a critic
   checking the work.
 - **Talks and learns:** speak to it and your personas answer out loud. Tell it when it's right or wrong, and a built-in
