@@ -14,13 +14,17 @@ Windows PC before it goes out.
 
 ## 🕷️ Ibis Spider: a free AI that reads your own books and answers with the page number
 
-[![Watch the Ibis Spider 1.0.9 tour](https://img.youtube.com/vi/BmxEAwKA2js/maxresdefault.jpg)](https://youtu.be/BmxEAwKA2js)
+[![Watch the Ibis Spider 1.0.12 tour](https://img.youtube.com/vi/h1jgWVw6p1U/maxresdefault.jpg)](https://youtu.be/h1jgWVw6p1U)
 
 - **Answers from YOUR library**, naming the book and the page so you can check it. If the answer isn't in your books, it
   says so instead of making something up.
 - **Reads what you give it:** PDF, EPUB, Word, Excel, PowerPoint, web pages, even scanned pages. It sorts everything onto
   shelves for you.
-- **Remembers (new in 1.0.11):** tell it something today, ask next week in a new chat, and it knows. Correct it and it
+- **Shows the pictures with the words (new in 1.0.12):** it finds the pictures in your PDF books by itself and shows
+  them with your search results, answers and the book's text. Click one to see its whole page, with the book's own page number.
+- **Speaks your language (new in 1.0.12):** English or Español for every button, and Translate page for the book
+  passages, offline on your PC.
+- **Remembers:** tell it something today, ask next week in a new chat, and it knows. Correct it and it
   keeps the correction. 👍 and 👎 feed its memory, and under every answer it shows what it knew and what it didn't.
 - **Writes with you:** stories, books, scripts, comics, ads, songs, cards, how-to guides and contracts, with a critic
   checking the work.
