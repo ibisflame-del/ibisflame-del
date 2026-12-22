@@ -20,10 +20,13 @@ Windows PC before it goes out.
   says so instead of making something up.
 - **Reads what you give it:** PDF, EPUB, Word, Excel, PowerPoint, web pages, even scanned pages. It sorts everything onto
   shelves for you.
-- **Shows the pictures with the words (new in 1.0.12):** it finds the pictures in your PDF books by itself and shows
+- **Shows the pictures with the words:** it finds the pictures in your PDF books by itself and shows
   them with your search results, answers and the book's text. Click one to see its whole page, with the book's own page number.
-- **Speaks your language (new in 1.0.12):** English or Español for every button, and Translate page for the book
+- **Speaks your language:** English or Español for every button, and Translate page for the book
   passages, offline on your PC.
+- **Studies your books (new in 1.0.13):** pick the books you want it to really know and press Start. It reads them
+  piece by piece like a person, tests itself, and uses what it learned in chat. On a sealed exam it found the right
+  place for 47 of 48 questions on studied books (25 of 48 without studying).
 - **Remembers:** tell it something today, ask next week in a new chat, and it knows. Correct it and it
   keeps the correction. 👍 and 👎 feed its memory, and under every answer it shows what it knew and what it didn't.
 - **Writes with you:** stories, books, scripts, comics, ads, songs, cards, how-to guides and contracts, with a critic
