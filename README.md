@@ -116,6 +116,11 @@ Windows PC before it goes out.
   before and after. In the tour, held-out loss fell from 4.45 to 1.54.
 - **Export** the result as one GGUF file for Ollama or IQC. Training needs an NVIDIA card; the Forge, planner and chat
   run without one.
+- **It remembers:** asked about earlier chats and its own work, it got 24 of 24 right with its brain (0 of 24 without),
+  and when it was never told something it said so 8 times out of 8. Its memory stays on your PC; FORGET really forgets.
+- **English or Español:** every button and message from the 🌐 menu, plus a page translator that runs on your PC.
+- **Updates itself:** it asks once, checks every update's signature and fingerprint, and puts your version back if a
+  new one doesn't start. Your datasets and creatures are never touched.
 
 **→ [Try the lab free on itch.io](https://ibisflame.itch.io/dr-frankensteins-reanimation-labs)**
 
