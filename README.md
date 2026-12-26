@@ -73,7 +73,11 @@ Windows PC before it goes out.
   and voice tracks; an audio editor that measures every change before and after; a photo editor; 32 built-in fonts for
   lettering and comic pages.
 - **Make with AI on your own graphics card:** pictures, video (Wan 2.2) and voices (Qwen3-TTS) with the models *you*
-  choose. This needs an NVIDIA card with 6 GB or more; a one-click setup for those parts is the next update.
+  choose. This needs an NVIDIA card with 6 GB or more, and one click sets those parts up.
+- **She remembers:** asked about earlier chats, she got 23 of 24 right with her brain (0 of 24 without), and when she
+  was never told something she said so 8 times out of 8. Her memory stays on your PC; FORGET really forgets.
+- **English or Español:** every button and message from the 🌐 menu, plus a page translator that runs on your PC.
+- **A wall around the tools she builds:** they can't read your files, reach the internet or your home network.
 - **Safe by design:** adults only, a real person's face or voice needs their consent, and what she makes with AI is
   labelled AI-generated.
 - **Updates herself:** she asks once, checks every update's signature and fingerprint, and puts your version back if a
