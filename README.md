@@ -33,6 +33,8 @@ Windows PC before it goes out.
   checking the work.
 - **Talks and learns:** speak to it and your personas answer out loud. Tell it when it's right or wrong, and a built-in
   exam shows whether it really learned.
+- **Works on a brand-new PC (new in 1.0.14):** Setup brings what a fresh Windows is missing, and every version is tested
+  on brand-new Windows 10 and 11 PCs before it goes out, including updating itself and undoing a bad update.
 - **Private:** no account, no ads, no tracking. Use a free local AI through Ollama or LM Studio so nothing leaves your
   PC, or your own cloud key. Keys are locked with Windows' own encryption.
 
