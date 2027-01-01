@@ -97,8 +97,13 @@ Windows PC before it goes out.
   errors marked as you type, and a terminal.
 - **An AI coder on the model *you* pick:** ask it about your code, or let it do the work. It reads, edits, runs the tests
   and fixes, and you watch every step. Every change can be undone.
-- **Measured, not claimed:** on a 6 GB laptop, ministral-3 fixed 9 of 9 real test tasks and granite4.1:3b fixed 1 of 9,
-  each judged by running the code.
+- **Checked, proven, undoable (new in 0.3.0):** a separate code reviewer checks the AI's work, every job leaves a receipt,
+  a fix counts only when a test proves it, and one press undoes a whole job. Plus tab autocomplete, 📝 My exam (your own
+  tasks re-run when you switch models) and 📖 Explain this change.
+- **Behind a wall:** the AI's commands run on a copy of your project in a locked box: your personal files and all network
+  are refused.
+- **Measured, not claimed:** on a 6 GB laptop, qwen3.5:9b did 12 of 12 test tasks and 6 of 6 hidden checks on bigger
+  projects (the recommendation); ministral-3 did 12 of 12 and 4 of 6, twice as fast. Each judged by running the code.
 - **A test robot, your coding books, locked boxes:** the AI can use your project's page like a person, search your own
   books while it works, and run projects in IQC's boxes.
 
